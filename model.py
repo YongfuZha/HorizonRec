@@ -223,8 +223,8 @@ class DiffuSAS(torch.nn.Module):
         self.sigma = 0.01
         # self.users_mix_perferences=self.get_user_perference("mix_train")
         # self.users_mix_perferences=self.users_mix_perferences.detach()
-        self.users_mix_perferences=self.get_split_mix_perference("train","mix_train")
-        self.users_mix_perferences=self.users_mix_perferences.detach()
+        # self.users_mix_perferences=self.get_split_mix_perference("train","mix_train")
+        # self.users_mix_perferences=self.users_mix_perferences.detach()
         self.top_k=10
         self.up_mix_p=False
         self.train_data_length=args.train_lengths

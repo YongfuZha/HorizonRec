@@ -84,6 +84,10 @@ def main():
 
     # this fails embedding init 'Embedding' object has no attribute 'dim'
     # model.apply(torch.nn.init.xavier_uniform_)
+    with torch.no_grad():
+        model.users_mix_perferences = model.get_split_mix_perference(
+            "train", "mix_train"
+        )
 
     model.train() # enable model training
 
